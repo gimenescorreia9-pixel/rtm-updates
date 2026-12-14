@@ -1,6 +1,6 @@
 {
   "product": "RTM Oficial Premium",
   "channel": "stable",
-  "enabled": true,
+  "enabled": false,
   "status": "active"
 }
