@@ -1,6 +1,6 @@
 {
   "product": "RTM Oficial Premium",
   "channel": "stable",
-  "enabled": false,
-  "status": "awaiting_signed_release"
+  "enabled": true,
+  "status": "active"
 }
